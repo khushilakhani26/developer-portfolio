@@ -1,0 +1,23 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Date and Time: Sun Nov 29 20:20:52 UTC 2026
+
+CPU Model:
+Model name:                              13th Gen Intel(R) Core(TM) i5-1334U
+
+Number of CPU Cores:
+12
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       522Mi       7.0Gi       4.1Mi       288Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      1 systemd          0.2
+     93 systemd-udevd    0.1
+    139 networkd-dispat  0.1
+
+Report generated successfully.
