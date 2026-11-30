@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khushi | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+        }
+
+        section {
+            max-width: 850px;
+            margin: 25px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #1d4ed8;
+            margin-bottom: 12px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 7px 14px;
+            margin: 5px;
+            border-radius: 20px;
+        }
+
+        a {
+            color: #2563eb;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #172554;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Khushi Lakhani</h1>
+    <p>Computer Science Student | Developer</p>
+    <p>University: KR Mangalam University | Batch: 2026-202</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science student interested in
+        programming, software development and technology.
+        I enjoy learning new skills and building practical projects.
+    </p>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>Linux</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>HTML</span>
+        <span>CSS</span>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <h3>DeveloperPortfolio</h3>
+    <p>
+        A CSE Capstone project demonstrating Linux,
+        Bash scripting, GitHub API interaction
+        and portfolio development.
+    </p>
+    <a href="https://github.com/khushilakhani26/developer-portfolio">
+        View GitHub Project
+    </a>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>
+        GitHub:
+        <a href="https://github.com/khushilakhani26">
+            My GitHub Profile
+        </a>
+    </p>
+    <p>
+        LinkedIn:
+        <a href="YOUR_LINKEDIN_URL">
+            My LinkedIn Profile
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Khushi Lakhani | Developer Portfolio</p>
+</footer>
+
+</body>
+</html>
+nano index.html
